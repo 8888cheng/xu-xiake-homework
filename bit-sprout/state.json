@@ -1,0 +1,119 @@
+{
+ "v": 1,
+ "updated": null,
+ "groups": [
+  {
+   "id": "g1",
+   "name": "第1组",
+   "self": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "selfAt": null,
+   "teacher": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "teacherAt": null
+  },
+  {
+   "id": "g2",
+   "name": "第2组",
+   "self": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "selfAt": null,
+   "teacher": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "teacherAt": null
+  },
+  {
+   "id": "g3",
+   "name": "第3组",
+   "self": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "selfAt": null,
+   "teacher": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "teacherAt": null
+  },
+  {
+   "id": "g4",
+   "name": "第4组",
+   "self": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "selfAt": null,
+   "teacher": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "teacherAt": null
+  },
+  {
+   "id": "g5",
+   "name": "第5组",
+   "self": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "selfAt": null,
+   "teacher": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "teacherAt": null
+  },
+  {
+   "id": "g6",
+   "name": "第6组",
+   "self": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "selfAt": null,
+   "teacher": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "teacherAt": null
+  }
+ ],
+ "subs": {
+  "act1": {},
+  "act2": {},
+  "act3": {}
+ }
+}
