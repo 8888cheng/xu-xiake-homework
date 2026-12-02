@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-02T15:57:29.865Z",
+ "updated": "2026-12-02T15:57:31.473Z",
  "groups": [
   {
    "id": "g1",
@@ -13,12 +13,12 @@
    },
    "selfAt": null,
    "teacher": {
-    "listen": 2,
+    "listen": 3,
     "express": 0,
     "coop": 0,
     "reflect": 0
    },
-   "teacherAt": "2026-12-02T15:57:28.316Z"
+   "teacherAt": "2026-12-02T15:57:30.035Z"
   },
   {
    "id": "g2",
