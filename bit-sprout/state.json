@@ -1,17 +1,17 @@
 {
  "v": 1,
- "updated": "2026-12-02T14:39:50.074Z",
+ "updated": "2026-12-02T14:40:21.706Z",
  "groups": [
   {
    "id": "g1",
    "name": "第1组",
    "self": {
-    "listen": 0,
-    "express": 0,
-    "coop": 0,
-    "reflect": 0
+    "listen": 3,
+    "express": 2,
+    "coop": 3,
+    "reflect": 1
    },
-   "selfAt": null,
+   "selfAt": "2026-12-02T14:40:21.706Z",
    "teacher": {
     "listen": 0,
     "express": 0,
