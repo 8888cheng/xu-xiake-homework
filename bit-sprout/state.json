@@ -1,1 +1,121 @@
-{"v": 1, "updated": "2026-12-02T14:40:21.706Z", "groups": [{"id": "g1", "name": "第1组", "self": {"listen": 3, "express": 2, "coop": 3, "reflect": 1}, "selfAt": "2026-12-02T14:40:21.706Z", "teacher": {"listen": 3, "express": 2, "coop": 2, "reflect": 1}, "teacherAt": "2026-12-02T14:41:00Z"}, {"id": "g2", "name": "第2组", "self": {"listen": 0, "express": 0, "coop": 0, "reflect": 0}, "selfAt": null, "teacher": {"listen": 0, "express": 0, "coop": 0, "reflect": 0}, "teacherAt": null}, {"id": "g3", "name": "第3组", "self": {"listen": 0, "express": 0, "coop": 0, "reflect": 0}, "selfAt": null, "teacher": {"listen": 0, "express": 0, "coop": 0, "reflect": 0}, "teacherAt": null}, {"id": "g4", "name": "第4组", "self": {"listen": 0, "express": 0, "coop": 0, "reflect": 0}, "selfAt": null, "teacher": {"listen": 0, "express": 0, "coop": 0, "reflect": 0}, "teacherAt": null}, {"id": "g5", "name": "第5组", "self": {"listen": 0, "express": 0, "coop": 0, "reflect": 0}, "selfAt": null, "teacher": {"listen": 0, "express": 0, "coop": 0, "reflect": 0}, "teacherAt": null}, {"id": "g6", "name": "第6组", "self": {"listen": 0, "express": 0, "coop": 0, "reflect": 0}, "selfAt": null, "teacher": {"listen": 0, "express": 0, "coop": 0, "reflect": 0}, "teacherAt": null}], "subs": {"act1": {"g1": "2026-12-02T14:39:50.074Z"}, "act2": {}, "act3": {}}}
+{
+ "v": 1,
+ "updated": "2026-12-02T14:41:22.817Z",
+ "groups": [
+  {
+   "id": "g1",
+   "name": "第1组",
+   "self": {
+    "listen": 3,
+    "express": 2,
+    "coop": 3,
+    "reflect": 1
+   },
+   "selfAt": "2026-12-02T14:40:21.706Z",
+   "teacher": {
+    "listen": 3,
+    "express": 2,
+    "coop": 2,
+    "reflect": 1
+   },
+   "teacherAt": "2026-12-02T14:41:22.107Z"
+  },
+  {
+   "id": "g2",
+   "name": "第2组",
+   "self": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "selfAt": null,
+   "teacher": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "teacherAt": null
+  },
+  {
+   "id": "g3",
+   "name": "第3组",
+   "self": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "selfAt": null,
+   "teacher": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "teacherAt": null
+  },
+  {
+   "id": "g4",
+   "name": "第4组",
+   "self": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "selfAt": null,
+   "teacher": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "teacherAt": null
+  },
+  {
+   "id": "g5",
+   "name": "第5组",
+   "self": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "selfAt": null,
+   "teacher": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "teacherAt": null
+  },
+  {
+   "id": "g6",
+   "name": "第6组",
+   "self": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "selfAt": null,
+   "teacher": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "teacherAt": null
+  }
+ ],
+ "subs": {
+  "act1": {
+   "g1": "2026-12-02T14:39:50.074Z"
+  },
+  "act2": {},
+  "act3": {}
+ }
+}
