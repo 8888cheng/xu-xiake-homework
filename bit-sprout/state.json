@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-02T15:59:05.453Z",
+ "updated": "2026-12-02T15:59:54.913Z",
  "groups": [
   {
    "id": "g1",
@@ -13,12 +13,12 @@
    },
    "selfAt": null,
    "teacher": {
-    "listen": 3,
+    "listen": 0,
     "express": 0,
     "coop": 0,
     "reflect": 0
    },
-   "teacherAt": "2026-12-02T15:57:30.035Z"
+   "teacherAt": null
   },
   {
    "id": "g2",
@@ -31,12 +31,12 @@
    },
    "selfAt": null,
    "teacher": {
-    "listen": 5,
+    "listen": 0,
     "express": 0,
     "coop": 0,
     "reflect": 0
    },
-   "teacherAt": "2026-12-02T15:57:34.871Z"
+   "teacherAt": null
   },
   {
    "id": "g3",
@@ -148,91 +148,8 @@
   }
  ],
  "subs": {
-  "act1": {
-   "g3": {
-    "at": "2026-12-02T15:59:05.453Z",
-    "snap": {
-     "cells": {
-      "input1": "",
-      "input2": "",
-      "result": "",
-      "output": "",
-      "cond1j": "",
-      "cond1s": "",
-      "cond2j": "",
-      "cond2s": ""
-     }
-    }
-   },
-   "g2": {
-    "at": "2026-12-02T15:56:15.759Z",
-    "snap": {
-     "cells": {
-      "input1": "",
-      "input2": "光线强度",
-      "result": "",
-      "output": "",
-      "cond1j": "土壤湿度",
-      "cond1s": "开关量1",
-      "cond2j": "开关量2",
-      "cond2s": "喷淋状态"
-     }
-    }
-   }
-  },
-  "act2": {
-   "g2": {
-    "at": "2026-12-02T15:57:08.465Z",
-    "snap": {
-     "rows": [
-      {
-       "label": "实验1：干燥+弱光",
-       "soil": "1",
-       "light": "1",
-       "c1": "满足",
-       "sw1": "假",
-       "c2": "满足",
-       "sw2": "真",
-       "result": "真",
-       "spray": "关闭"
-      },
-      {
-       "label": "实验2：干燥+强光",
-       "soil": "",
-       "light": "",
-       "c1": "",
-       "sw1": "",
-       "c2": "",
-       "sw2": "",
-       "result": "",
-       "spray": ""
-      },
-      {
-       "label": "实验3：湿润+弱光",
-       "soil": "",
-       "light": "",
-       "c1": "",
-       "sw1": "",
-       "c2": "",
-       "sw2": "",
-       "result": "",
-       "spray": ""
-      },
-      {
-       "label": "实验4：湿润+强光",
-       "soil": "",
-       "light": "",
-       "c1": "",
-       "sw1": "",
-       "c2": "",
-       "sw2": "",
-       "result": "",
-       "spray": ""
-      }
-     ]
-    }
-   }
-  },
+  "act1": {},
+  "act2": {},
   "act3": {}
  }
 }
