@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-02T15:07:32.702Z",
+ "updated": "2026-12-02T15:25:19.839Z",
  "groups": [
   {
    "id": "g1",
@@ -77,96 +77,6 @@
   {
    "id": "g1796224051224_4",
    "name": "第5组",
-   "self": {
-    "listen": 0,
-    "express": 0,
-    "coop": 0,
-    "reflect": 0
-   },
-   "teacher": {
-    "listen": 0,
-    "express": 0,
-    "coop": 0,
-    "reflect": 0
-   },
-   "selfAt": null,
-   "teacherAt": null
-  },
-  {
-   "id": "g1796224051224_5",
-   "name": "第6组",
-   "self": {
-    "listen": 0,
-    "express": 0,
-    "coop": 0,
-    "reflect": 0
-   },
-   "teacher": {
-    "listen": 0,
-    "express": 0,
-    "coop": 0,
-    "reflect": 0
-   },
-   "selfAt": null,
-   "teacherAt": null
-  },
-  {
-   "id": "g1796224051224_6",
-   "name": "第7组",
-   "self": {
-    "listen": 0,
-    "express": 0,
-    "coop": 0,
-    "reflect": 0
-   },
-   "teacher": {
-    "listen": 0,
-    "express": 0,
-    "coop": 0,
-    "reflect": 0
-   },
-   "selfAt": null,
-   "teacherAt": null
-  },
-  {
-   "id": "g1796224051224_7",
-   "name": "第8组",
-   "self": {
-    "listen": 0,
-    "express": 0,
-    "coop": 0,
-    "reflect": 0
-   },
-   "teacher": {
-    "listen": 0,
-    "express": 0,
-    "coop": 0,
-    "reflect": 0
-   },
-   "selfAt": null,
-   "teacherAt": null
-  },
-  {
-   "id": "g1796224051224_8",
-   "name": "第9组",
-   "self": {
-    "listen": 0,
-    "express": 0,
-    "coop": 0,
-    "reflect": 0
-   },
-   "teacher": {
-    "listen": 0,
-    "express": 0,
-    "coop": 0,
-    "reflect": 0
-   },
-   "selfAt": null,
-   "teacherAt": null
-  },
-  {
-   "id": "g1796224051224_9",
-   "name": "第10组",
    "self": {
     "listen": 0,
     "express": 0,
