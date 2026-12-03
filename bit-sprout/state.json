@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-03T14:26:59.435Z",
+ "updated": "2026-12-03T14:27:01.148Z",
  "groups": [
   {
    "id": "g1",
@@ -13,12 +13,12 @@
    },
    "selfAt": null,
    "teacher": {
-    "listen": 3,
-    "express": 0,
+    "listen": 0,
+    "express": 1,
     "coop": 0,
     "reflect": 0
    },
-   "teacherAt": "2026-12-03T14:26:47.687Z"
+   "teacherAt": "2026-12-03T14:26:59.696Z"
   },
   {
    "id": "g2",
@@ -31,12 +31,12 @@
    },
    "selfAt": null,
    "teacher": {
-    "listen": 2,
+    "listen": 0,
     "express": 0,
     "coop": 0,
     "reflect": 0
    },
-   "teacherAt": "2026-12-03T14:26:38.039Z"
+   "teacherAt": "2026-12-03T14:26:43.574Z"
   },
   {
    "id": "g3",
