@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-03T09:03:56.946Z",
+ "updated": "2026-12-03T09:04:01.139Z",
  "groups": [
   {
    "id": "g1",
@@ -33,10 +33,10 @@
    "teacher": {
     "listen": 0,
     "express": 2,
-    "coop": 1,
+    "coop": 2,
     "reflect": 0
    },
-   "teacherAt": "2026-12-03T02:22:10.551Z"
+   "teacherAt": "2026-12-03T09:03:55.408Z"
   },
   {
    "id": "g3",
@@ -51,10 +51,10 @@
    "teacher": {
     "listen": 0,
     "express": 1,
-    "coop": 1,
+    "coop": 2,
     "reflect": 0
    },
-   "teacherAt": "2026-12-03T02:28:20.413Z"
+   "teacherAt": "2026-12-03T09:03:56.584Z"
   },
   {
    "id": "g1796224051224_3",
@@ -69,10 +69,10 @@
     "listen": 0,
     "express": 1,
     "coop": 1,
-    "reflect": 0
+    "reflect": 1
    },
    "selfAt": null,
-   "teacherAt": "2026-12-03T02:51:54.621Z"
+   "teacherAt": "2026-12-03T09:03:57.184Z"
   },
   {
    "id": "g1796224051224_4",
@@ -84,13 +84,13 @@
     "reflect": 0
    },
    "teacher": {
-    "listen": 0,
+    "listen": 1,
     "express": 0,
     "coop": 0,
     "reflect": 0
    },
    "selfAt": null,
-   "teacherAt": null
+   "teacherAt": "2026-12-03T09:03:54.736Z"
   }
  ],
  "subs": {
