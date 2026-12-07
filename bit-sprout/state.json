@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-07T03:01:16.350Z",
+ "updated": "2026-12-07T03:01:19.473Z",
  "groups": [
   {
    "id": "g1",
@@ -114,10 +114,10 @@
    "id": "g1796607748108_6",
    "name": "第7组",
    "self": {
-    "listen": 0,
+    "listen": 3,
     "express": 0,
-    "coop": 0,
-    "reflect": 0
+    "coop": 3,
+    "reflect": 2
    },
    "teacher": {
     "listen": 0,
@@ -125,7 +125,7 @@
     "coop": 0,
     "reflect": 0
    },
-   "selfAt": null,
+   "selfAt": "2026-12-07T03:01:19.473Z",
    "teacherAt": null
   },
   {
