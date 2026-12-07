@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-07T07:38:37.672Z",
+ "updated": "2026-12-07T08:18:48.557Z",
  "groups": [
   {
    "id": "g1",
@@ -11,7 +11,7 @@
     "coop": 0,
     "reflect": 0
    },
-   "selfAt": "2026-12-07T07:34:47.702Z",
+   "selfAt": null,
    "teacher": {
     "listen": 0,
     "express": 0,
@@ -24,12 +24,12 @@
    "id": "g2",
    "name": "第2组",
    "self": {
-    "listen": 3,
+    "listen": 0,
     "express": 0,
-    "coop": 3,
-    "reflect": 3
+    "coop": 0,
+    "reflect": 0
    },
-   "selfAt": "2026-12-07T07:36:26.906Z",
+   "selfAt": null,
    "teacher": {
     "listen": 0,
     "express": 0,
@@ -47,7 +47,7 @@
     "coop": 0,
     "reflect": 0
    },
-   "selfAt": "2026-12-07T07:31:39.105Z",
+   "selfAt": null,
    "teacher": {
     "listen": 0,
     "express": 0,
@@ -71,7 +71,7 @@
     "coop": 0,
     "reflect": 0
    },
-   "selfAt": "2026-12-07T07:34:56.233Z",
+   "selfAt": null,
    "teacherAt": null
   },
   {
@@ -89,7 +89,7 @@
     "coop": 0,
     "reflect": 0
    },
-   "selfAt": "2026-12-07T07:34:59.421Z",
+   "selfAt": null,
    "teacherAt": null
   },
   {
@@ -107,7 +107,7 @@
     "coop": 0,
     "reflect": 0
    },
-   "selfAt": "2026-12-07T07:35:02.768Z",
+   "selfAt": null,
    "teacherAt": null
   },
   {
@@ -148,23 +148,7 @@
   }
  ],
  "subs": {
-  "act1": {
-   "g2": {
-    "at": "2026-12-07T07:38:37.672Z",
-    "snap": {
-     "cells": {
-      "input1": "光线强度",
-      "input2": "土壤湿度",
-      "result": "运算结果",
-      "output": "喷淋状态",
-      "cond1j": "光线强度<阈值?",
-      "cond1s": "土壤湿度<阈值?",
-      "cond2j": "开关量1",
-      "cond2s": "开关量2"
-     }
-    }
-   }
-  },
+  "act1": {},
   "act2": {},
   "act3": {}
  }
