@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-07T01:42:32.938Z",
+ "updated": "2026-12-07T01:59:42.346Z",
  "groups": [
   {
    "id": "g1",
@@ -14,7 +14,7 @@
    "selfAt": null,
    "teacher": {
     "listen": 0,
-    "express": 1,
+    "express": 0,
     "coop": 0,
     "reflect": 0
    },
@@ -32,7 +32,7 @@
    "selfAt": null,
    "teacher": {
     "listen": 0,
-    "express": 1,
+    "express": 0,
     "coop": 0,
     "reflect": 0
    },
@@ -50,7 +50,7 @@
    "selfAt": null,
    "teacher": {
     "listen": 0,
-    "express": 1,
+    "express": 0,
     "coop": 0,
     "reflect": 0
    },
@@ -67,7 +67,7 @@
    },
    "teacher": {
     "listen": 0,
-    "express": 1,
+    "express": 0,
     "coop": 0,
     "reflect": 0
    },
@@ -86,7 +86,7 @@
    "teacher": {
     "listen": 0,
     "express": 0,
-    "coop": 1,
+    "coop": 0,
     "reflect": 0
    },
    "selfAt": null,
@@ -103,7 +103,7 @@
    },
    "teacher": {
     "listen": 0,
-    "express": 1,
+    "express": 0,
     "coop": 0,
     "reflect": 0
    },
