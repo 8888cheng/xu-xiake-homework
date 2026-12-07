@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-06T10:06:09.066Z",
+ "updated": "2026-12-07T01:42:29.506Z",
  "groups": [
   {
    "id": "g1",
@@ -109,6 +109,42 @@
    },
    "selfAt": null,
    "teacherAt": "2026-12-06T10:06:01.701Z"
+  },
+  {
+   "id": "g1796607748108_6",
+   "name": "第7组",
+   "self": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "teacher": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "selfAt": null,
+   "teacherAt": null
+  },
+  {
+   "id": "g1796607748108_7",
+   "name": "第8组",
+   "self": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "teacher": {
+    "listen": 0,
+    "express": 0,
+    "coop": 0,
+    "reflect": 0
+   },
+   "selfAt": null,
+   "teacherAt": null
   }
  ],
  "subs": {
