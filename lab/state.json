@@ -1,4 +1,14 @@
 {
- "groups": [],
- "updated": "2026-12-22T09:49:02.826Z"
+ "groups": [
+  {
+   "id": "lab_cj0he7gqmxyglkwm",
+   "name": "张三",
+   "photos": [],
+   "source": "",
+   "grades": [],
+   "dialogue": [],
+   "updated": "2026-12-22T09:49:07.603Z"
+  }
+ ],
+ "updated": "2026-12-22T09:49:07.603Z"
 }
